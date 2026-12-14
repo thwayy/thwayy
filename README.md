@@ -5,7 +5,7 @@ I am a third-year BSc (Hons) Computing student at the National College of Irelan
 I'm interested in software development, testing, IT infrastructure and system administration. I enjoy building and tinkering with applications and understanding how systems work behind the scenes.
 
 - 🎓 Currently maintaining a First Class Honours average
-- 🌱 Currently exploring system design and cloud technologies
+- 🌱 Exploring system design and cloud technologies
 - 💼 Seeking a 6-month work placement commencing January/early February 2027
 
 ## 🔧️ Technical Skills
